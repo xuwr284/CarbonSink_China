@@ -10,7 +10,6 @@ agb_int(:,6:17)=agb_int(:,6:17)/10;% convert to Mg/ha
 agb_int(:,13)=agb_int(:,16);
 grids=readgeoraster([folder,'Data\Grids.tif']);% Unique ID for each 1 by 1 grid
 dis10=readmatrix([folder,'Data\Disturbance.txt']);%%1ID 2Year 3BA 4grids 5 agb 6CCI AGB 7treecover  8Aforest 9 deforest 10-33plant 11 dis
-dis10(:,5)=dis10(:,5)/10;
 dis10(dis10(:,5)<0,:)=[]; % remove agb<0 pixels
 dis10(dis10(:,11)==0,:)=[];
 dis10(dis10(:,2)==2.02,:)=[];% remove pixels disturbed in 2020 year
