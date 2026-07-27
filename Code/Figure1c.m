@@ -116,7 +116,6 @@ writematrix(curve,[folder,folderdir,'\REF_natural_curve.csv']);
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 disaff=readmatrix([folder,'Data\Aff.txt']);%%1ID 2Year 3BA 4grids 5agb 6Aforest 7 deforest 8-33plant 9 dis
-disaff(:,5)=disaff(:,5)/10;
 disaff(disaff(:,5)<0,:)=[];disaff(disaff(:,6)<0,:)=[];disaff(disaff(:,7)>0,:)=[];disaff(disaff(:,9)>0,:)=[];
 disaff(disaff(:,2)==2.02,:)=[];disaff(:,2)=disaff(:,2)-3/1000; % detect 3y early
 data=disaff(disaff(:,4)==ID,:);data(data(:,5)==0,:)=[];
